@@ -102,7 +102,7 @@ class WebConfig:
 @dataclass(frozen=True)
 class GolfConfig:
     enabled: bool = True
-    post_time: str = "08:00"
+    post_time: str = "06:00"
     missed_posts: str = "latest"
     card_max_players: int = 10
     on_score_edit: str = "none"

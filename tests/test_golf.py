@@ -261,9 +261,9 @@ def test_front_nine_posts_once_at_post_time(tmp_path):
     for n in range(ANCHOR, ANCHOR + 9):
         service.db.add_score(score(n, 1, 4))
 
-    clock.set(FRONT_DONE, 7, 59)
+    clock.set(FRONT_DONE, 5, 59)
     assert service.due_golf() == []
-    clock.set(FRONT_DONE, 8, 0)
+    clock.set(FRONT_DONE, 6, 0)
     assert service.due_golf() == [FRONT]
     asyncio.run(service.post_due(channel.send))
     [header] = golf_messages(channel)

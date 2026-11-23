@@ -48,7 +48,7 @@ min_games_all_time = 5
 # The morning after each front nine and each full round, the bot posts the round's
 # leaderboard, with its hole-by-hole scorecard as an image (/wordlebot golf shows it any time).
 enabled = true
-post_time = "08:00"       # HH:MM (24-hour), local to [schedule] timezone
+post_time = "06:00"       # HH:MM (24-hour), local to [schedule] timezone
 # If the bot misses a post until the next one is due: "latest" posts only the newer
 # one; "all" posts every missed one (since the last posted), oldest first.
 missed_posts = "latest"
